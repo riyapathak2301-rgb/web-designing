@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile Card</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px gray;
+            text-align: center;
+        }
+
+        img {
+            width: 130px;
+            height: 150px;
+            border-radius: 15px;
+        }
+
+        .name {
+            background-color: navy;
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .info {
+            font-size: 15px;
+            text-align: center;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .about {
+            margin-top: 15px;
+            background-color: lightblue;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 style="color: white; background-color: navy; padding: 10px;">
+        4. Student Profile Card
+    </h2>
+
+    <div class="card">
+
+        <img src="photo.jpg" alt="Student Photo">
+
+        <h2 class="name">Riya Pathak</h2>
+
+        <p class="info">Roll No: 12345</p>
+        <p class="info">Branch: CSE</p>
+        <p class="info">Email: riyapathak2301@gmail.com</p>
+
+        <button onclick="showAbout()">About Me</button>
+
+        <p class="about" id="aboutText" style="display: none;">
+            Passionate about coding and learning new technologies.
+        </p>
+
+    </div>
+
+    <script>
+        function showAbout() {
+            var text = document.getElementById("aboutText");
+
+            if (text.style.display === "none") {
+                text.style.display = "block";
+            } else {
+                text.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
+
+
